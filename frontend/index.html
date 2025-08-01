@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>🎓 My Chatbot</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-br from-blue-100 to-white min-h-screen flex items-center justify-center">
+  <div class="bg-white w-full max-w-2xl shadow-xl rounded-xl p-6">
+    <h1 class="text-3xl font-bold text-center text-blue-700 mb-6">🎓 My Chatbot</h1>
+
+    <div id="chatbox" class="h-96 overflow-y-auto bg-gray-100 p-4 rounded border border-gray-300 mb-4 space-y-2">
+      <!-- Messages will appear here -->
+    </div>
+
+    <div class="flex">
+      <input id="userInput" type="text" placeholder="Ask me anything about college..." 
+             class="flex-1 p-3 border border-gray-300 rounded-l-lg focus:outline-none focus:ring-2 focus:ring-blue-500" />
+      <button onclick="sendMessage()" 
+              class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-r-lg font-semibold">
+        Send
+      </button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
